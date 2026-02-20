@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+}M:\ICS128\Labs\Index\Lab_05
+.calculator {
+    height: 300px;
+    width: 225px;
+    background-color: #1c1b1b;
+}
+
+#display{
+    width: 100%;
+}
+.buttons-div {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    padding: 25px;
+
+}
+button.btn {
+    color: white;
+    background-color: #2e2c2c;
+    border-radius: 50px;
+    font-weight: bold;
+}
+button.btn-operator {
+    color: white;
+    background: linear-gradient(90deg,rgba(42, 123, 155, 1) 0%, rgba(119, 87, 199, 1) 100%);
+    border-radius: 50px;
+    font-weight: bold;
+}
+button.btn:hover{
+    background-color: #494545;
+    color: white;
+}
+button.btn-operator:hover{
+    background-color: #494545;
+    color: white;
+}
+button.btn:active{
+
+    background-color: #353232;
+}
+button.btn-operator:active{
+    background-color: #353232;
+}
